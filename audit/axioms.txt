@@ -1,0 +1,688 @@
+DECL|«Erdos1053.erdos_1053.variants.guy.R2»|OMA.R_Erdos1053_erdos_1053_variants_guy_R2.all_prime_powers_bounded|OMA.R_Erdos1053_erdos_1053_variants_guy_R2.all_prime_powers_bounded
+'OMA.R_Erdos1053_erdos_1053_variants_guy_R2.all_prime_powers_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|«Erdos1053.erdos_1053.variants.guy.R2»|OMA.R_Erdos1053_erdos_1053_variants_guy_R2.H1|OMA.R_Erdos1053_erdos_1053_variants_guy_R2.H1
+'OMA.R_Erdos1053_erdos_1053_variants_guy_R2.H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|«Erdos1053.erdos_1053.variants.guy.R2»|OMA.R_Erdos1053_erdos_1053_variants_guy_R2.largest_prime_alternative|OMA.R_Erdos1053_erdos_1053_variants_guy_R2.largest_prime_alternative
+'OMA.R_Erdos1053_erdos_1053_variants_guy_R2.largest_prime_alternative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|«Erdos1053.erdos_1053.variants.guy.R2»|OMA.R_Erdos1053_erdos_1053_variants_guy_R2.H2|OMA.R_Erdos1053_erdos_1053_variants_guy_R2.H2
+'OMA.R_Erdos1053_erdos_1053_variants_guy_R2.H2' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|«Erdos1053.erdos_1053.variants.guy.R2»|OMA.R_Erdos1053_erdos_1053_variants_guy_R2.divides_of_full_prime_powers|OMA.R_Erdos1053_erdos_1053_variants_guy_R2.divides_of_full_prime_powers
+'OMA.R_Erdos1053_erdos_1053_variants_guy_R2.divides_of_full_prime_powers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|«Erdos1053.erdos_1053.variants.guy.R2»|OMA.R_Erdos1053_erdos_1053_variants_guy_R2.classify_through_eight|OMA.R_Erdos1053_erdos_1053_variants_guy_R2.classify_through_eight
+'OMA.R_Erdos1053_erdos_1053_variants_guy_R2.classify_through_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|«Erdos1053.erdos_1053.variants.guy.R2»|OMA.R_Erdos1053_erdos_1053_variants_guy_R2.case_120|OMA.R_Erdos1053_erdos_1053_variants_guy_R2.case_120
+'OMA.R_Erdos1053_erdos_1053_variants_guy_R2.case_120' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|«Erdos1053.erdos_1053.variants.guy.R2»|OMA.R_Erdos1053_erdos_1053_variants_guy_R2.main|OMA.R_Erdos1053_erdos_1053_variants_guy_R2.main
+'OMA.R_Erdos1053_erdos_1053_variants_guy_R2.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|«Erdos1053.erdos_1053.variants.guy.R2»|OMA.R_Erdos1053_erdos_1053_variants_guy_R2.prime_dvd_succ_of_smaller_prime|OMA.R_Erdos1053_erdos_1053_variants_guy_R2.prime_dvd_succ_of_smaller_prime
+'OMA.R_Erdos1053_erdos_1053_variants_guy_R2.prime_dvd_succ_of_smaller_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|«Erdos1053.erdos_1053.variants.guy.R2»|OMA.R_Erdos1053_erdos_1053_variants_guy_R2.finite_of_repeated_prime_powers_bounded|OMA.R_Erdos1053_erdos_1053_variants_guy_R2.finite_of_repeated_prime_powers_bounded
+'OMA.R_Erdos1053_erdos_1053_variants_guy_R2.finite_of_repeated_prime_powers_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyRepeatedPrimeMultiplier|OMA.GuyH2.weight_lt_of_not_factored|_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.weight_lt_of_not_factored
+'_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.weight_lt_of_not_factored' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyRepeatedPrimeMultiplier|OMA.GuyH2.weight_multiplier_le|_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.weight_multiplier_le
+'_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.weight_multiplier_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyRepeatedPrimeMultiplier|OMA.GuyH2.repeated_product_le_of_count|_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.repeated_product_le_of_count
+'_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.repeated_product_le_of_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyRepeatedPrimeMultiplier|OMA.GuyH2.singleRatio_le_one|_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.singleRatio_le_one
+'_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.singleRatio_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyRepeatedPrimeMultiplier|OMA.GuyH2.localRatio|_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.localRatio
+'_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.localRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyRepeatedPrimeMultiplier|OMA.GuyH2.repeated_product_pos|_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.repeated_product_pos
+'_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.repeated_product_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyRepeatedPrimeMultiplier|OMA.GuyH2.repeatedOddPrimeProduct|OMA.GuyH2.repeatedOddPrimeProduct
+'OMA.GuyH2.repeatedOddPrimeProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyRepeatedPrimeMultiplier|OMA.GuyH2.localRatio_fixed_le|_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.localRatio_fixed_le
+'_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.localRatio_fixed_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyRepeatedPrimeMultiplier|OMA.GuyH2.weight_pos|_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.weight_pos
+'_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.weight_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyRepeatedPrimeMultiplier|OMA.GuyH2.localRatio_nonneg|_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.localRatio_nonneg
+'_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.localRatio_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyRepeatedPrimeMultiplier|OMA.GuyH2.repeatedOddPrimes|OMA.GuyH2.repeatedOddPrimes
+'OMA.GuyH2.repeatedOddPrimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyRepeatedPrimeMultiplier|OMA.GuyH2.multiplier_le_of_repeated_odd_primes|OMA.GuyH2.multiplier_le_of_repeated_odd_primes
+'OMA.GuyH2.multiplier_le_of_repeated_odd_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyRepeatedPrimeMultiplier|OMA.GuyH2.prod_singleRatio_le|_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.prod_singleRatio_le
+'_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.prod_singleRatio_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyRepeatedPrimeMultiplier|OMA.GuyH2.eulerFactor|_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.eulerFactor
+'_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.eulerFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyRepeatedPrimeMultiplier|OMA.GuyH2.weight_multiplier_eq_prod|_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.weight_multiplier_eq_prod
+'_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.weight_multiplier_eq_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyRepeatedPrimeMultiplier|OMA.GuyH2.multiplier_le_of_repeated_odd_prime_product_le|OMA.GuyH2.multiplier_le_of_repeated_odd_prime_product_le
+'OMA.GuyH2.multiplier_le_of_repeated_odd_prime_product_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyRepeatedPrimeMultiplier|OMA.GuyH2.weight|_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.weight
+'_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyRepeatedPrimeMultiplier|OMA.GuyH2.repeated_prime|_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.repeated_prime
+'_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.repeated_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyRepeatedPrimeMultiplier|OMA.GuyH2.weight_bounds|_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.weight_bounds
+'_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.weight_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyRepeatedPrimeMultiplier|OMA.GuyH2.singleRatio_eq|_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.singleRatio_eq
+'_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.singleRatio_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyRepeatedPrimeMultiplier|OMA.GuyH2.halfSucc|_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.halfSucc
+'_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.halfSucc' does not depend on any axioms
+DECL|GuyRepeatedPrimeMultiplier|OMA.GuyH2.twice_halfSucc|_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.twice_halfSucc
+'_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.twice_halfSucc' depends on axioms: [propext, Quot.sound]
+DECL|GuyRepeatedPrimeMultiplier|OMA.GuyH2.reciprocal_sum_le_euler_product|_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.reciprocal_sum_le_euler_product
+'_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.reciprocal_sum_le_euler_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyRepeatedPrimeMultiplier|OMA.GuyH2.repeatedOddPrimeProduct_le_pow_card|OMA.GuyH2.repeatedOddPrimeProduct_le_pow_card
+'OMA.GuyH2.repeatedOddPrimeProduct_le_pow_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyRepeatedPrimeMultiplier|OMA.GuyH2.exists_multiplier_bound_of_repeated_odd_prime_count|OMA.GuyH2.exists_multiplier_bound_of_repeated_odd_prime_count
+'OMA.GuyH2.exists_multiplier_bound_of_repeated_odd_prime_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyRepeatedPrimeMultiplier|OMA.GuyH2.one_le_eulerFactor|_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.one_le_eulerFactor
+'_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.one_le_eulerFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyRepeatedPrimeMultiplier|OMA.GuyH2.erdos_1053_bounded_repeated_odd_prime_count|OMA.GuyH2.erdos_1053_bounded_repeated_odd_prime_count
+'OMA.GuyH2.erdos_1053_bounded_repeated_odd_prime_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyRepeatedPrimeMultiplier|OMA.GuyH2.singleRatio_le_exp|_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.singleRatio_le_exp
+'_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.singleRatio_le_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyRepeatedPrimeMultiplier|OMA.GuyH2.mem_repeatedOddPrimes|OMA.GuyH2.mem_repeatedOddPrimes
+'OMA.GuyH2.mem_repeatedOddPrimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyRepeatedPrimeMultiplier|OMA.GuyH2.weight_prime|_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.weight_prime
+'_private.GuyRepeatedPrimeMultiplier.0.OMA.GuyH2.weight_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyRepeatedPrimeMultiplier|OMA.GuyH2.erdos_1053_bounded_repeated_odd_prime_product|OMA.GuyH2.erdos_1053_bounded_repeated_odd_prime_product
+'OMA.GuyH2.erdos_1053_bounded_repeated_odd_prime_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyOddPerfect|OMA.GuyOddPerfect.isPerfectFor_two_iff_triperfect_double|OMA.GuyOddPerfect.isPerfectFor_two_iff_triperfect_double
+'OMA.GuyOddPerfect.isPerfectFor_two_iff_triperfect_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyOddPerfect|OMA.GuyOddPerfect.finite_odd_perfect_of_finite_triperfect|OMA.GuyOddPerfect.finite_odd_perfect_of_finite_triperfect
+'OMA.GuyOddPerfect.finite_odd_perfect_of_finite_triperfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyOddPerfect|OMA.GuyOddPerfect.image_double_odd_perfect|OMA.GuyOddPerfect.image_double_odd_perfect
+'OMA.GuyOddPerfect.image_double_odd_perfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyOddPerfect|OMA.GuyOddPerfect.perfect_iff_triperfect_double|OMA.GuyOddPerfect.perfect_iff_triperfect_double
+'OMA.GuyOddPerfect.perfect_iff_triperfect_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.tendsto_ratio_large_prime|_private.GuyH2.0.OMA.GuyH2.tendsto_ratio_large_prime
+'_private.GuyH2.0.OMA.GuyH2.tendsto_ratio_large_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.ratio|_private.GuyH2.0.OMA.GuyH2.ratio
+'_private.GuyH2.0.OMA.GuyH2.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.integer_gap|_private.GuyH2.0.OMA.GuyH2.integer_gap
+'_private.GuyH2.0.OMA.GuyH2.integer_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.limit_bounded_factors|_private.GuyH2.0.OMA.GuyH2.limit_bounded_factors
+'_private.GuyH2.0.OMA.GuyH2.limit_bounded_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.limit_mul|_private.GuyH2.0.OMA.GuyH2.limit_mul
+'_private.GuyH2.0.OMA.GuyH2.limit_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.h2_iff_bound_at_two|OMA.GuyH2.h2_iff_bound_at_two
+'OMA.GuyH2.h2_iff_bound_at_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.gap_of_bounded_primes|_private.GuyH2.0.OMA.GuyH2.gap_of_bounded_primes
+'_private.GuyH2.0.OMA.GuyH2.gap_of_bounded_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.BoundAtTwo|OMA.GuyH2.BoundAtTwo
+'OMA.GuyH2.BoundAtTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.one_le_ratio|_private.GuyH2.0.OMA.GuyH2.one_le_ratio
+'_private.GuyH2.0.OMA.GuyH2.one_le_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.even_sigma_of_odd_exponent|_private.GuyH2.0.OMA.GuyH2.even_sigma_of_odd_exponent
+'_private.GuyH2.0.OMA.GuyH2.even_sigma_of_odd_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.finite_of_bounded_even_exponent_count_and_two|OMA.GuyH2.finite_of_bounded_even_exponent_count_and_two
+'OMA.GuyH2.finite_of_bounded_even_exponent_count_and_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.v₂_mul|_private.GuyH2.0.OMA.GuyH2.v₂_mul
+'_private.GuyH2.0.OMA.GuyH2.v₂_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.𝒰|_private.GuyH2.0.OMA.GuyH2.𝒰
+'_private.GuyH2.0.OMA.GuyH2.𝒰' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.constant_or_infinite|_private.GuyH2.0.OMA.GuyH2.constant_or_infinite
+'_private.GuyH2.0.OMA.GuyH2.constant_or_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.eq_one_of_sigma_eq|_private.GuyH2.0.OMA.GuyH2.eq_one_of_sigma_eq
+'_private.GuyH2.0.OMA.GuyH2.eq_one_of_sigma_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.self_le_sigma|_private.GuyH2.0.OMA.GuyH2.self_le_sigma
+'_private.GuyH2.0.OMA.GuyH2.self_le_sigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.v₂|_private.GuyH2.0.OMA.GuyH2.v₂
+'_private.GuyH2.0.OMA.GuyH2.v₂' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.remove_prime|_private.GuyH2.0.OMA.GuyH2.remove_prime
+'_private.GuyH2.0.OMA.GuyH2.remove_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.two_exponent_le_of_no_odd_core|OMA.GuyH2.two_exponent_le_of_no_odd_core
+'OMA.GuyH2.two_exponent_le_of_no_odd_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.ratio_prime_pow|_private.GuyH2.0.OMA.GuyH2.ratio_prime_pow
+'_private.GuyH2.0.OMA.GuyH2.ratio_prime_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.odd_squarefree_core_eq_one|_private.GuyH2.0.OMA.GuyH2.odd_squarefree_core_eq_one
+'_private.GuyH2.0.OMA.GuyH2.odd_squarefree_core_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.mul_equality|_private.GuyH2.0.OMA.GuyH2.mul_equality
+'_private.GuyH2.0.OMA.GuyH2.mul_equality' depends on axioms: [propext, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.guy_of_h1_and_bound_at_two|OMA.GuyH2.guy_of_h1_and_bound_at_two
+'OMA.GuyH2.guy_of_h1_and_bound_at_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.exponent_le_one_off_two|_private.GuyH2.0.OMA.GuyH2.exponent_le_one_off_two
+'_private.GuyH2.0.OMA.GuyH2.exponent_le_one_off_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.ratio_mul_of_coprime|_private.GuyH2.0.OMA.GuyH2.ratio_mul_of_coprime
+'_private.GuyH2.0.OMA.GuyH2.ratio_mul_of_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.two_exponent_le_squarefree_odd_part|OMA.GuyH2.two_exponent_le_squarefree_odd_part
+'OMA.GuyH2.two_exponent_le_squarefree_odd_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.ratio_le_pow_prime_count|_private.GuyH2.0.OMA.GuyH2.ratio_le_pow_prime_count
+'_private.GuyH2.0.OMA.GuyH2.ratio_le_pow_prime_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.odd_part_odd|_private.GuyH2.0.OMA.GuyH2.odd_part_odd
+'_private.GuyH2.0.OMA.GuyH2.odd_part_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.v₂_of_odd|_private.GuyH2.0.OMA.GuyH2.v₂_of_odd
+'_private.GuyH2.0.OMA.GuyH2.v₂_of_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.odd_core_of_large_two_exponent|OMA.GuyH2.odd_core_of_large_two_exponent
+'OMA.GuyH2.odd_core_of_large_two_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.limit_constant|_private.GuyH2.0.OMA.GuyH2.limit_constant
+'_private.GuyH2.0.OMA.GuyH2.limit_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.prime_count_le|OMA.GuyH2.prime_count_le
+'OMA.GuyH2.prime_count_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.exponent_le_squarefree_odd_part|OMA.GuyH2.exponent_le_squarefree_odd_part
+'OMA.GuyH2.exponent_le_squarefree_odd_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.limit_prime_powers|_private.GuyH2.0.OMA.GuyH2.limit_prime_powers
+'_private.GuyH2.0.OMA.GuyH2.limit_prime_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.finite_squarefree_odd_part|OMA.GuyH2.finite_squarefree_odd_part
+'OMA.GuyH2.finite_squarefree_odd_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.finite_of_bounded_prime_count_and_two|OMA.GuyH2.finite_of_bounded_prime_count_and_two
+'OMA.GuyH2.finite_of_bounded_prime_count_and_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.tendsto_ratio_fixed_prime|_private.GuyH2.0.OMA.GuyH2.tendsto_ratio_fixed_prime
+'_private.GuyH2.0.OMA.GuyH2.tendsto_ratio_fixed_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.finite_odd_of_bounded_prime_count|OMA.GuyH2.finite_odd_of_bounded_prime_count
+'OMA.GuyH2.finite_odd_of_bounded_prime_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.prime_power_increment|_private.GuyH2.0.OMA.GuyH2.prime_power_increment
+'_private.GuyH2.0.OMA.GuyH2.prime_power_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.RatioLimit|_private.GuyH2.0.OMA.GuyH2.RatioLimit
+'_private.GuyH2.0.OMA.GuyH2.RatioLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.two_exponent_le_odd_multiplier|OMA.GuyH2.two_exponent_le_odd_multiplier
+'OMA.GuyH2.two_exponent_le_odd_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyH2|OMA.GuyH2.gapExponent|OMA.GuyH2.gapExponent
+'OMA.GuyH2.gapExponent' does not depend on any axioms
+DECL|GuyH2|OMA.GuyH2.finite_of_bounded_repeated_primes_and_two|OMA.GuyH2.finite_of_bounded_repeated_primes_and_two
+'OMA.GuyH2.finite_of_bounded_repeated_primes_and_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.tree_three|_private.GuyTriperfect.0.OMA.GuyH2.tree_three
+'_private.GuyTriperfect.0.OMA.GuyH2.tree_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.tree_product_of_squarefree_odd_part|OMA.GuyH2.tree_product_of_squarefree_odd_part
+'OMA.GuyH2.tree_product_of_squarefree_odd_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.tree_identity|_private.GuyTriperfect.0.OMA.GuyH2.tree_identity
+'_private.GuyTriperfect.0.OMA.GuyH2.tree_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.cardFactors_exponent_succ_le|OMA.GuyH2.cardFactors_exponent_succ_le
+'OMA.GuyH2.cardFactors_exponent_succ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.triperfect_exponent_shape|OMA.GuyH2.triperfect_exponent_shape
+'OMA.GuyH2.triperfect_exponent_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.height_one|_private.GuyTriperfect.0.OMA.GuyH2.height_one
+'_private.GuyTriperfect.0.OMA.GuyH2.height_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.squarefree_odd_part_product|OMA.GuyH2.squarefree_odd_part_product
+'OMA.GuyH2.squarefree_odd_part_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.ne_zero_of_odd|_private.GuyTriperfect.0.OMA.GuyH2.ne_zero_of_odd
+'_private.GuyTriperfect.0.OMA.GuyH2.ne_zero_of_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.dedekindHeight|OMA.GuyH2.dedekindHeight
+'OMA.GuyH2.dedekindHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.height_two|_private.GuyTriperfect.0.OMA.GuyH2.height_two
+'_private.GuyTriperfect.0.OMA.GuyH2.height_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.tree_two_pow|_private.GuyTriperfect.0.OMA.GuyH2.tree_two_pow
+'_private.GuyTriperfect.0.OMA.GuyH2.tree_two_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.oddPrimeTreeProduct|OMA.GuyH2.oddPrimeTreeProduct
+'OMA.GuyH2.oddPrimeTreeProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.tree_mul|_private.GuyTriperfect.0.OMA.GuyH2.tree_mul
+'_private.GuyTriperfect.0.OMA.GuyH2.tree_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.cardFactors_le_mersenne_height|_private.GuyTriperfect.0.OMA.GuyH2.cardFactors_le_mersenne_height
+'_private.GuyTriperfect.0.OMA.GuyH2.cardFactors_le_mersenne_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.triperfect_mersenne_divisor_height|OMA.GuyH2.triperfect_mersenne_divisor_height
+'OMA.GuyH2.triperfect_mersenne_divisor_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.tree_odd_prime|_private.GuyTriperfect.0.OMA.GuyH2.tree_odd_prime
+'_private.GuyTriperfect.0.OMA.GuyH2.tree_odd_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.tree_one|_private.GuyTriperfect.0.OMA.GuyH2.tree_one
+'_private.GuyTriperfect.0.OMA.GuyH2.tree_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.tree_prod|_private.GuyTriperfect.0.OMA.GuyH2.tree_prod
+'_private.GuyTriperfect.0.OMA.GuyH2.tree_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.height_prod|_private.GuyTriperfect.0.OMA.GuyH2.height_prod
+'_private.GuyTriperfect.0.OMA.GuyH2.height_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.primeProduct_squarefree|_private.GuyTriperfect.0.OMA.GuyH2.primeProduct_squarefree
+'_private.GuyTriperfect.0.OMA.GuyH2.primeProduct_squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.le_two_pow_dedekindHeight|OMA.GuyH2.le_two_pow_dedekindHeight
+'OMA.GuyH2.le_two_pow_dedekindHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.mersenne_height_lower|_private.GuyTriperfect.0.OMA.GuyH2.mersenne_height_lower
+'_private.GuyTriperfect.0.OMA.GuyH2.mersenne_height_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.sigma_two_pow_mul_squarefree|_private.GuyTriperfect.0.OMA.GuyH2.sigma_two_pow_mul_squarefree
+'_private.GuyTriperfect.0.OMA.GuyH2.sigma_two_pow_mul_squarefree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.mersenne_height_step|OMA.GuyH2.mersenne_height_step
+'OMA.GuyH2.mersenne_height_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.exponent_succ_le_of_index_primes_le|OMA.GuyH2.exponent_succ_le_of_index_primes_le
+'OMA.GuyH2.exponent_succ_le_of_index_primes_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.dedekindHeight_odd_prime|OMA.GuyH2.dedekindHeight_odd_prime
+'OMA.GuyH2.dedekindHeight_odd_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.triperfect_index_eq_of_not_mersenne_prime|OMA.GuyH2.triperfect_index_eq_of_not_mersenne_prime
+'OMA.GuyH2.triperfect_index_eq_of_not_mersenne_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.dedekindHeight_mul|OMA.GuyH2.dedekindHeight_mul
+'OMA.GuyH2.dedekindHeight_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.successorProduct_mul|_private.GuyTriperfect.0.OMA.GuyH2.successorProduct_mul
+'_private.GuyTriperfect.0.OMA.GuyH2.successorProduct_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.height_prime|_private.GuyTriperfect.0.OMA.GuyH2.height_prime
+'_private.GuyTriperfect.0.OMA.GuyH2.height_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.height_three|_private.GuyTriperfect.0.OMA.GuyH2.height_three
+'_private.GuyTriperfect.0.OMA.GuyH2.height_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.tree_two|_private.GuyTriperfect.0.OMA.GuyH2.tree_two
+'_private.GuyTriperfect.0.OMA.GuyH2.tree_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.successorProduct_prime|_private.GuyTriperfect.0.OMA.GuyH2.successorProduct_prime
+'_private.GuyTriperfect.0.OMA.GuyH2.successorProduct_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.primeProduct_prime|_private.GuyTriperfect.0.OMA.GuyH2.primeProduct_prime
+'_private.GuyTriperfect.0.OMA.GuyH2.primeProduct_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.mersenne_height_of_squarefree_odd_part|OMA.GuyH2.mersenne_height_of_squarefree_odd_part
+'OMA.GuyH2.mersenne_height_of_squarefree_odd_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.primeHeight|_private.GuyTriperfect.0.OMA.GuyH2.primeHeight
+'_private.GuyTriperfect.0.OMA.GuyH2.primeHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.successorProduct_ne_zero|_private.GuyTriperfect.0.OMA.GuyH2.successorProduct_ne_zero
+'_private.GuyTriperfect.0.OMA.GuyH2.successorProduct_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.height_odd_prime_half|_private.GuyTriperfect.0.OMA.GuyH2.height_odd_prime_half
+'_private.GuyTriperfect.0.OMA.GuyH2.height_odd_prime_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.squarefree_odd_part_valuation_sum|OMA.GuyH2.squarefree_odd_part_valuation_sum
+'OMA.GuyH2.squarefree_odd_part_valuation_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.triperfect_proper_divisor_mersenne_prime|OMA.GuyH2.triperfect_proper_divisor_mersenne_prime
+'OMA.GuyH2.triperfect_proper_divisor_mersenne_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.primeProduct|_private.GuyTriperfect.0.OMA.GuyH2.primeProduct
+'_private.GuyTriperfect.0.OMA.GuyH2.primeProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.tree_odd_prime_half|_private.GuyTriperfect.0.OMA.GuyH2.tree_odd_prime_half
+'_private.GuyTriperfect.0.OMA.GuyH2.tree_odd_prime_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.exists_triperfect_squarefree_odd_part_iff|OMA.GuyH2.exists_triperfect_squarefree_odd_part_iff
+'OMA.GuyH2.exists_triperfect_squarefree_odd_part_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.successorProduct|_private.GuyTriperfect.0.OMA.GuyH2.successorProduct
+'_private.GuyTriperfect.0.OMA.GuyH2.successorProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.squarefree_odd_part_iff_height_and_tree|OMA.GuyH2.squarefree_odd_part_iff_height_and_tree
+'OMA.GuyH2.squarefree_odd_part_iff_height_and_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.primeTree|_private.GuyTriperfect.0.OMA.GuyH2.primeTree
+'_private.GuyTriperfect.0.OMA.GuyH2.primeTree' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.primeProduct_mul|_private.GuyTriperfect.0.OMA.GuyH2.primeProduct_mul
+'_private.GuyTriperfect.0.OMA.GuyH2.primeProduct_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfect|OMA.GuyH2.height_two_pow|_private.GuyTriperfect.0.OMA.GuyH2.height_two_pow
+'_private.GuyTriperfect.0.OMA.GuyH2.height_two_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuySquarefreeMultiplier|OMA.GuyH2.mersenneFactor_eq|_private.GuySquarefreeMultiplier.0.OMA.GuyH2.mersenneFactor_eq
+'_private.GuySquarefreeMultiplier.0.OMA.GuyH2.mersenneFactor_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuySquarefreeMultiplier|OMA.GuyH2.one_le_mersenneFactor|_private.GuySquarefreeMultiplier.0.OMA.GuyH2.one_le_mersenneFactor
+'_private.GuySquarefreeMultiplier.0.OMA.GuyH2.one_le_mersenneFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuySquarefreeMultiplier|OMA.GuyH2.range_mersenneFactor_bound|_private.GuySquarefreeMultiplier.0.OMA.GuyH2.range_mersenneFactor_bound
+'_private.GuySquarefreeMultiplier.0.OMA.GuyH2.range_mersenneFactor_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuySquarefreeMultiplier|OMA.GuyH2.prod_successorRatio_le_four|_private.GuySquarefreeMultiplier.0.OMA.GuyH2.prod_successorRatio_le_four
+'_private.GuySquarefreeMultiplier.0.OMA.GuyH2.prod_successorRatio_le_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuySquarefreeMultiplier|OMA.GuyH2.primeWeight|_private.GuySquarefreeMultiplier.0.OMA.GuyH2.primeWeight
+'_private.GuySquarefreeMultiplier.0.OMA.GuyH2.primeWeight' does not depend on any axioms
+DECL|GuySquarefreeMultiplier|OMA.GuyH2.multiplierWeight_prime|OMA.GuyH2.multiplierWeight_prime
+'OMA.GuyH2.multiplierWeight_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuySquarefreeMultiplier|OMA.GuyH2.successorRatio|_private.GuySquarefreeMultiplier.0.OMA.GuyH2.successorRatio
+'_private.GuySquarefreeMultiplier.0.OMA.GuyH2.successorRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuySquarefreeMultiplier|OMA.GuyH2.multiplier_le_nine_of_squarefree_ordCompl|OMA.GuyH2.multiplier_le_nine_of_squarefree_ordCompl
+'OMA.GuyH2.multiplier_le_nine_of_squarefree_ordCompl' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuySquarefreeMultiplier|OMA.GuyH2.multiplierWeight_lt_eight_of_squarefree_odd_part|OMA.GuyH2.multiplierWeight_lt_eight_of_squarefree_odd_part
+'OMA.GuyH2.multiplierWeight_lt_eight_of_squarefree_odd_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuySquarefreeMultiplier|OMA.GuyH2.exponentIndex|_private.GuySquarefreeMultiplier.0.OMA.GuyH2.exponentIndex
+'_private.GuySquarefreeMultiplier.0.OMA.GuyH2.exponentIndex' does not depend on any axioms
+DECL|GuySquarefreeMultiplier|OMA.GuyH2.successorRatio_of_two_pow|_private.GuySquarefreeMultiplier.0.OMA.GuyH2.successorRatio_of_two_pow
+'_private.GuySquarefreeMultiplier.0.OMA.GuyH2.successorRatio_of_two_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuySquarefreeMultiplier|OMA.GuyH2.weight_two|_private.GuySquarefreeMultiplier.0.OMA.GuyH2.weight_two
+'_private.GuySquarefreeMultiplier.0.OMA.GuyH2.weight_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuySquarefreeMultiplier|OMA.GuyH2.weight_odd_prime|_private.GuySquarefreeMultiplier.0.OMA.GuyH2.weight_odd_prime
+'_private.GuySquarefreeMultiplier.0.OMA.GuyH2.weight_odd_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuySquarefreeMultiplier|OMA.GuyH2.mersenneFactor|_private.GuySquarefreeMultiplier.0.OMA.GuyH2.mersenneFactor
+'_private.GuySquarefreeMultiplier.0.OMA.GuyH2.mersenneFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuySquarefreeMultiplier|OMA.GuyH2.erdos_1053_squarefree_odd_part|OMA.GuyH2.erdos_1053_squarefree_odd_part
+'OMA.GuyH2.erdos_1053_squarefree_odd_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuySquarefreeMultiplier|OMA.GuyH2.weight_pos|_private.GuySquarefreeMultiplier.0.OMA.GuyH2.weight_pos
+'_private.GuySquarefreeMultiplier.0.OMA.GuyH2.weight_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuySquarefreeMultiplier|OMA.GuyH2.weight_succ_le|_private.GuySquarefreeMultiplier.0.OMA.GuyH2.weight_succ_le
+'_private.GuySquarefreeMultiplier.0.OMA.GuyH2.weight_succ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuySquarefreeMultiplier|OMA.GuyH2.multiplierWeight|OMA.GuyH2.multiplierWeight
+'OMA.GuyH2.multiplierWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuySquarefreeMultiplier|OMA.GuyH2.eq_two_pow_of_ratio_gt_one|_private.GuySquarefreeMultiplier.0.OMA.GuyH2.eq_two_pow_of_ratio_gt_one
+'_private.GuySquarefreeMultiplier.0.OMA.GuyH2.eq_two_pow_of_ratio_gt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuySquarefreeMultiplier|OMA.GuyH2.multiplierWeight_bounds|OMA.GuyH2.multiplierWeight_bounds
+'OMA.GuyH2.multiplierWeight_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuySquarefreeMultiplier|OMA.GuyH2.successorRatio_nonneg|_private.GuySquarefreeMultiplier.0.OMA.GuyH2.successorRatio_nonneg
+'_private.GuySquarefreeMultiplier.0.OMA.GuyH2.successorRatio_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuySquarefreeMultiplier|OMA.GuyH2.multiplier_le_nine_of_squarefree_odd_part|OMA.GuyH2.multiplier_le_nine_of_squarefree_odd_part
+'OMA.GuyH2.multiplier_le_nine_of_squarefree_odd_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuySquarefreeMultiplier|OMA.GuyH2.mersenne_multiplier_product_le_four|OMA.GuyH2.mersenne_multiplier_product_le_four
+'OMA.GuyH2.mersenne_multiplier_product_le_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuySquarefreeResidues|OMA.GuyH2.squarefree_odd_part_valuation_away_two|OMA.GuyH2.squarefree_odd_part_valuation_away_two
+'OMA.GuyH2.squarefree_odd_part_valuation_away_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuySquarefreeResidues|OMA.GuyH2.card_primeFactors_two_mod_three_le|OMA.GuyH2.card_primeFactors_two_mod_three_le
+'OMA.GuyH2.card_primeFactors_two_mod_three_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuySquarefreeResidues|OMA.GuyH2.triperfect_residues_mod_three_powers|OMA.GuyH2.triperfect_residues_mod_three_powers
+'OMA.GuyH2.triperfect_residues_mod_three_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuySquarefreeResidues|OMA.GuyH2.two_mod_three_iff|_private.GuySquarefreeResidues.0.OMA.GuyH2.two_mod_three_iff
+'_private.GuySquarefreeResidues.0.OMA.GuyH2.two_mod_three_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyTriperfectChains|OMA.GuyH2.triperfect_excludes_chain_order|OMA.GuyH2.triperfect_excludes_chain_order
+'OMA.GuyH2.triperfect_excludes_chain_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectChains|OMA.GuyH2.height_ratio_of_dvd|_private.GuyTriperfectChains.0.OMA.GuyH2.height_ratio_of_dvd
+'_private.GuyTriperfectChains.0.OMA.GuyH2.height_ratio_of_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyTriperfectChains|OMA.GuyH2.prime_two_mod_three_dvd|_private.GuyTriperfectChains.0.OMA.GuyH2.prime_two_mod_three_dvd
+'_private.GuyTriperfectChains.0.OMA.GuyH2.prime_two_mod_three_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyTriperfectChains|OMA.GuyH2.height_of_two_mod_three|_private.GuyTriperfectChains.0.OMA.GuyH2.height_of_two_mod_three
+'_private.GuyTriperfectChains.0.OMA.GuyH2.height_of_two_mod_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyTriperfectChains|OMA.GuyH2.mersenne_mod_three|_private.GuyTriperfectChains.0.OMA.GuyH2.mersenne_mod_three
+'_private.GuyTriperfectChains.0.OMA.GuyH2.mersenne_mod_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectChains|OMA.GuyH2.safe_prime_factor|_private.GuyTriperfectChains.0.OMA.GuyH2.safe_prime_factor
+'_private.GuyTriperfectChains.0.OMA.GuyH2.safe_prime_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectChains|OMA.GuyH2.exists_excluded_order_with_large_prime_factors|OMA.GuyH2.exists_excluded_order_with_large_prime_factors
+'OMA.GuyH2.exists_excluded_order_with_large_prime_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectChains|OMA.GuyH2.triperfect_excludes_1129|OMA.GuyH2.triperfect_excludes_1129
+'OMA.GuyH2.triperfect_excludes_1129' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectChains|OMA.GuyH2.order_dvd_iff_dvd_mersenne|_private.GuyTriperfectChains.0.OMA.GuyH2.order_dvd_iff_dvd_mersenne
+'_private.GuyTriperfectChains.0.OMA.GuyH2.order_dvd_iff_dvd_mersenne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyTriperfectChains|OMA.GuyH2.PrimeSuccChain|OMA.GuyH2.PrimeSuccChain
+'OMA.GuyH2.PrimeSuccChain' depends on axioms: [propext]
+DECL|GuyTriperfectChains|OMA.GuyH2.exists_excluded_index_with_large_prime_factors|OMA.GuyH2.exists_excluded_index_with_large_prime_factors
+'OMA.GuyH2.exists_excluded_index_with_large_prime_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectChains|OMA.GuyH2.height_ratio_of_prime_succ_chain|OMA.GuyH2.height_ratio_of_prime_succ_chain
+'OMA.GuyH2.height_ratio_of_prime_succ_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectChains|OMA.GuyH2.triperfect_excludes_safe_prime_factor|OMA.GuyH2.triperfect_excludes_safe_prime_factor
+'OMA.GuyH2.triperfect_excludes_safe_prime_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectChains|OMA.GuyH2.triperfect_excludes_83_mod_84|OMA.GuyH2.triperfect_excludes_83_mod_84
+'OMA.GuyH2.triperfect_excludes_83_mod_84' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectChains|OMA.GuyH2.order_of_prime_index_mersenne_factor|OMA.GuyH2.order_of_prime_index_mersenne_factor
+'OMA.GuyH2.order_of_prime_index_mersenne_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectChains|OMA.GuyH2.triperfect_excludes_prime_5332991|OMA.GuyH2.triperfect_excludes_prime_5332991
+'OMA.GuyH2.triperfect_excludes_prime_5332991' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectChains|OMA.GuyH2.triperfect_mersenne_divisor_height_mod_three|OMA.GuyH2.triperfect_mersenne_divisor_height_mod_three
+'OMA.GuyH2.triperfect_mersenne_divisor_height_mod_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectSmall|OMA.GuyH2.large_child|_private.GuyTriperfectSmall.0.OMA.GuyH2.large_child
+'_private.GuyTriperfectSmall.0.OMA.GuyH2.large_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectSmall|OMA.GuyH2.large_root|_private.GuyTriperfectSmall.0.OMA.GuyH2.large_root
+'_private.GuyTriperfectSmall.0.OMA.GuyH2.large_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectSmall|OMA.GuyH2.triperfect_exponent_le_fourteen_of_small_index_primes|OMA.GuyH2.triperfect_exponent_le_fourteen_of_small_index_primes
+'OMA.GuyH2.triperfect_exponent_le_fourteen_of_small_index_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyTriperfectSmall|OMA.GuyH2.height_at_forty_nine|_private.GuyTriperfectSmall.0.OMA.GuyH2.height_at_forty_nine
+'_private.GuyTriperfectSmall.0.OMA.GuyH2.height_at_forty_nine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyTriperfectSmall|OMA.GuyH2.triperfect_exponents_of_small_index_primes|OMA.GuyH2.triperfect_exponents_of_small_index_primes
+'OMA.GuyH2.triperfect_exponents_of_small_index_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectSmall|OMA.GuyH2.lucas_of_factors|_private.GuyTriperfectSmall.0.OMA.GuyH2.lucas_of_factors
+'_private.GuyTriperfectSmall.0.OMA.GuyH2.lucas_of_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectIndexGcd|OMA.GuyH2.mersenne_dvd_multiplier_mul_odd_part|OMA.GuyH2.mersenne_dvd_multiplier_mul_odd_part
+'OMA.GuyH2.mersenne_dvd_multiplier_mul_odd_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectIndexGcd|OMA.GuyH2.triperfect_index_gcd|OMA.GuyH2.triperfect_index_gcd
+'OMA.GuyH2.triperfect_index_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectIndexGcd|OMA.GuyH2.triperfect_excludes_prime_mul_order|OMA.GuyH2.triperfect_excludes_prime_mul_order
+'OMA.GuyH2.triperfect_excludes_prime_mul_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectIndexGcd|OMA.GuyH2.two_pow_eq_one_iff|_private.GuyTriperfectIndexGcd.0.OMA.GuyH2.two_pow_eq_one_iff
+'_private.GuyTriperfectIndexGcd.0.OMA.GuyH2.two_pow_eq_one_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyTriperfectIndexGcd|OMA.GuyH2.prime_dvd_multiplier_of_sq_dvd_mersenne|OMA.GuyH2.prime_dvd_multiplier_of_sq_dvd_mersenne
+'OMA.GuyH2.prime_dvd_multiplier_of_sq_dvd_mersenne' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectIndexGcd|OMA.GuyH2.triperfect_excludes_155_and_889|OMA.GuyH2.triperfect_excludes_155_and_889
+'OMA.GuyH2.triperfect_excludes_155_and_889' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectIndexGcd|OMA.GuyH2.coprime_semiprime_index_iff|OMA.GuyH2.coprime_semiprime_index_iff
+'OMA.GuyH2.coprime_semiprime_index_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectIndexGcd|OMA.GuyH2.sq_dvd_mersenne_of_mul_dvd_index|OMA.GuyH2.sq_dvd_mersenne_of_mul_dvd_index
+'OMA.GuyH2.sq_dvd_mersenne_of_mul_dvd_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectIndexGcd|OMA.GuyH2.triperfect_nontrivial_index_gcd_iff|OMA.GuyH2.triperfect_nontrivial_index_gcd_iff
+'OMA.GuyH2.triperfect_nontrivial_index_gcd_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectIndexGcd|OMA.GuyH2.triperfect_excludes_index_mul_mersenne|OMA.GuyH2.triperfect_excludes_index_mul_mersenne
+'OMA.GuyH2.triperfect_excludes_index_mul_mersenne' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyFourPerfect|OMA.GuyFourPerfect.triperfect_iff_fourperfect_three_mul|OMA.GuyFourPerfect.triperfect_iff_fourperfect_three_mul
+'OMA.GuyFourPerfect.triperfect_iff_fourperfect_three_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyFourPerfect|OMA.GuyFourPerfect.fourperfect_pairs_of_small_index_primes|OMA.GuyFourPerfect.fourperfect_pairs_of_small_index_primes
+'OMA.GuyFourPerfect.fourperfect_pairs_of_small_index_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyFourPerfect|OMA.GuyFourPerfect.fourperfect_numbers_of_small_index_primes|OMA.GuyFourPerfect.fourperfect_numbers_of_small_index_primes
+'OMA.GuyFourPerfect.fourperfect_numbers_of_small_index_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyFourPerfect|OMA.GuyFourPerfect.fourperfect_iff_triperfect_div_three|OMA.GuyFourPerfect.fourperfect_iff_triperfect_div_three
+'OMA.GuyFourPerfect.fourperfect_iff_triperfect_div_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectPrimitive|OMA.GuyH2.prime_dvd_semiprime_residual_iff_order|OMA.GuyH2.prime_dvd_semiprime_residual_iff_order
+'OMA.GuyH2.prime_dvd_semiprime_residual_iff_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectPrimitive|OMA.GuyH2.collision_excludes_multiples|_private.GuyTriperfectPrimitive.0.OMA.GuyH2.collision_excludes_multiples
+'_private.GuyTriperfectPrimitive.0.OMA.GuyH2.collision_excludes_multiples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyTriperfectPrimitive|OMA.GuyH2.semiprimeResidualHeight|OMA.GuyH2.semiprimeResidualHeight
+'OMA.GuyH2.semiprimeResidualHeight' depends on axioms: [propext]
+DECL|GuyTriperfectPrimitive|OMA.GuyH2.triperfect_semiprime_odd_part|OMA.GuyH2.triperfect_semiprime_odd_part
+'OMA.GuyH2.triperfect_semiprime_odd_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectPrimitive|OMA.GuyH2.order_dvd_mersenne|_private.GuyTriperfectPrimitive.0.OMA.GuyH2.order_dvd_mersenne
+'_private.GuyTriperfectPrimitive.0.OMA.GuyH2.order_dvd_mersenne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyTriperfectPrimitive|OMA.GuyH2.base_mul_residual|_private.GuyTriperfectPrimitive.0.OMA.GuyH2.base_mul_residual
+'_private.GuyTriperfectPrimitive.0.OMA.GuyH2.base_mul_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyTriperfectPrimitive|OMA.GuyH2.height_tree_mersenne_prime|_private.GuyTriperfectPrimitive.0.OMA.GuyH2.height_tree_mersenne_prime
+'_private.GuyTriperfectPrimitive.0.OMA.GuyH2.height_tree_mersenne_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyTriperfectPrimitive|OMA.GuyH2.base_add_residual_height|_private.GuyTriperfectPrimitive.0.OMA.GuyH2.base_add_residual_height
+'_private.GuyTriperfectPrimitive.0.OMA.GuyH2.base_add_residual_height' depends on axioms: [propext, Quot.sound]
+DECL|GuyTriperfectPrimitive|OMA.GuyH2.coprime_three_mul_two_pow|_private.GuyTriperfectPrimitive.0.OMA.GuyH2.coprime_three_mul_two_pow
+'_private.GuyTriperfectPrimitive.0.OMA.GuyH2.coprime_three_mul_two_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyTriperfectPrimitive|OMA.GuyH2.semiprime_collision_51|OMA.GuyH2.semiprime_collision_51
+'OMA.GuyH2.semiprime_collision_51' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectPrimitive|OMA.GuyH2.cancel_three_base|_private.GuyTriperfectPrimitive.0.OMA.GuyH2.cancel_three_base
+'_private.GuyTriperfectPrimitive.0.OMA.GuyH2.cancel_three_base' depends on axioms: [propext, Quot.sound]
+DECL|GuyTriperfectPrimitive|OMA.GuyH2.coprime_mersenne_primes|_private.GuyTriperfectPrimitive.0.OMA.GuyH2.coprime_mersenne_primes
+'_private.GuyTriperfectPrimitive.0.OMA.GuyH2.coprime_mersenne_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyTriperfectPrimitive|OMA.GuyH2.semiprimeMersenneBase|OMA.GuyH2.semiprimeMersenneBase
+'OMA.GuyH2.semiprimeMersenneBase' depends on axioms: [propext]
+DECL|GuyTriperfectPrimitive|OMA.GuyH2.base_height_tree|_private.GuyTriperfectPrimitive.0.OMA.GuyH2.base_height_tree
+'_private.GuyTriperfectPrimitive.0.OMA.GuyH2.base_height_tree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyTriperfectPrimitive|OMA.GuyH2.base_parts_dvd|_private.GuyTriperfectPrimitive.0.OMA.GuyH2.base_parts_dvd
+'_private.GuyTriperfectPrimitive.0.OMA.GuyH2.base_parts_dvd' depends on axioms: [propext]
+DECL|GuyTriperfectPrimitive|OMA.GuyH2.semiprimeMersenneResidual|OMA.GuyH2.semiprimeMersenneResidual
+'OMA.GuyH2.semiprimeMersenneResidual' depends on axioms: [propext]
+DECL|GuyTriperfectPrimitive|OMA.GuyH2.triperfect_excludes_mersenne_root_chain|OMA.GuyH2.triperfect_excludes_mersenne_root_chain
+'OMA.GuyH2.triperfect_excludes_mersenne_root_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectPrimitive|OMA.GuyH2.tree_mul_of_factors|_private.GuyTriperfectPrimitive.0.OMA.GuyH2.tree_mul_of_factors
+'_private.GuyTriperfectPrimitive.0.OMA.GuyH2.tree_mul_of_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyTriperfectPrimitive|OMA.GuyH2.semiprime_successor_collision|OMA.GuyH2.semiprime_successor_collision
+'OMA.GuyH2.semiprime_successor_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectPrimitive|OMA.GuyH2.split_height_tree|_private.GuyTriperfectPrimitive.0.OMA.GuyH2.split_height_tree
+'_private.GuyTriperfectPrimitive.0.OMA.GuyH2.split_height_tree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyTriperfectPrimitive|OMA.GuyH2.semiprime_mersenne_base_dvd|OMA.GuyH2.semiprime_mersenne_base_dvd
+'OMA.GuyH2.semiprime_mersenne_base_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectPrimitive|OMA.GuyH2.coprime_residual_part|_private.GuyTriperfectPrimitive.0.OMA.GuyH2.coprime_residual_part
+'_private.GuyTriperfectPrimitive.0.OMA.GuyH2.coprime_residual_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyTriperfectPrimitive|OMA.GuyH2.semiprime_collision_1821|OMA.GuyH2.semiprime_collision_1821
+'OMA.GuyH2.semiprime_collision_1821' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectPrimitive|OMA.GuyH2.semiprime_mersenne_base_coprime_residual|OMA.GuyH2.semiprime_mersenne_base_coprime_residual
+'OMA.GuyH2.semiprime_mersenne_base_coprime_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectPrimitive|OMA.GuyH2.prime_dvd_base_iff|_private.GuyTriperfectPrimitive.0.OMA.GuyH2.prime_dvd_base_iff
+'_private.GuyTriperfectPrimitive.0.OMA.GuyH2.prime_dvd_base_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyTriperfectPrimitive|OMA.GuyH2.exists_triperfect_semiprime_iff|OMA.GuyH2.exists_triperfect_semiprime_iff
+'OMA.GuyH2.exists_triperfect_semiprime_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyTriperfectPrimitive|OMA.GuyH2.order_eq_of_primitive|_private.GuyTriperfectPrimitive.0.OMA.GuyH2.order_eq_of_primitive
+'_private.GuyTriperfectPrimitive.0.OMA.GuyH2.order_eq_of_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuySmallPrimeCover|OMA.GuySmallPrimeCover.three_mul_weight_le|_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.three_mul_weight_le
+'_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.three_mul_weight_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuySmallPrimeCover|OMA.GuySmallPrimeCover.ratio_le_four_fifths|_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.ratio_le_four_fifths
+'_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.ratio_le_four_fifths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuySmallPrimeCover|OMA.GuySmallPrimeCover.prod_ratio_le|_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.prod_ratio_le
+'_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.prod_ratio_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuySmallPrimeCover|OMA.GuySmallPrimeCover.ratio|_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.ratio
+'_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuySmallPrimeCover|OMA.GuySmallPrimeCover.loss|_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.loss
+'_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuySmallPrimeCover|OMA.GuySmallPrimeCover.retained_product|_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.retained_product
+'_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.retained_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuySmallPrimeCover|OMA.GuySmallPrimeCover.triperfect_even_exponent_of_three_not_dvd|OMA.GuySmallPrimeCover.triperfect_even_exponent_of_three_not_dvd
+'OMA.GuySmallPrimeCover.triperfect_even_exponent_of_three_not_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuySmallPrimeCover|OMA.GuySmallPrimeCover.ratio_at_leaf|_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.ratio_at_leaf
+'_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.ratio_at_leaf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuySmallPrimeCover|OMA.GuySmallPrimeCover.weight_lt|_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.weight_lt
+'_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.weight_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuySmallPrimeCover|OMA.GuySmallPrimeCover.growing_ratio_index|_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.growing_ratio_index
+'_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.growing_ratio_index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuySmallPrimeCover|OMA.GuySmallPrimeCover.prime_support|_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.prime_support
+'_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.prime_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuySmallPrimeCover|OMA.GuySmallPrimeCover.int_multiplier_le_three_of_three_not_dvd|OMA.GuySmallPrimeCover.int_multiplier_le_three_of_three_not_dvd
+'OMA.GuySmallPrimeCover.int_multiplier_le_three_of_three_not_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuySmallPrimeCover|OMA.GuySmallPrimeCover.ratio_le_one|_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.ratio_le_one
+'_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.ratio_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuySmallPrimeCover|OMA.GuySmallPrimeCover.weighted_product|_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.weighted_product
+'_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.weighted_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuySmallPrimeCover|OMA.GuySmallPrimeCover.three_dvd_of_fourperfect|OMA.GuySmallPrimeCover.three_dvd_of_fourperfect
+'OMA.GuySmallPrimeCover.three_dvd_of_fourperfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuySmallPrimeCover|OMA.GuySmallPrimeCover.leafIndex|_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.leafIndex
+'_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.leafIndex' does not depend on any axioms
+DECL|GuySmallPrimeCover|OMA.GuySmallPrimeCover.prod_ratio_le_without_seven|_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.prod_ratio_le_without_seven
+'_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.prod_ratio_le_without_seven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuySmallPrimeCover|OMA.GuySmallPrimeCover.fourperfect_numbers_of_small_index_primes|OMA.GuySmallPrimeCover.fourperfect_numbers_of_small_index_primes
+'OMA.GuySmallPrimeCover.fourperfect_numbers_of_small_index_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuySmallPrimeCover|OMA.GuySmallPrimeCover.ratio_nonneg|_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.ratio_nonneg
+'_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.ratio_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuySmallPrimeCover|OMA.GuySmallPrimeCover.triperfect_three_or_five_or_seven_dvd|OMA.GuySmallPrimeCover.triperfect_three_or_five_or_seven_dvd
+'OMA.GuySmallPrimeCover.triperfect_three_or_five_or_seven_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuySmallPrimeCover|OMA.GuySmallPrimeCover.triperfect_three_not_dvd_mersenne|_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.triperfect_three_not_dvd_mersenne
+'_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.triperfect_three_not_dvd_mersenne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuySmallPrimeCover|OMA.GuySmallPrimeCover.leaf_product_le|_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.leaf_product_le
+'_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.leaf_product_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuySmallPrimeCover|OMA.GuySmallPrimeCover.multiplier_le_three_of_three_not_dvd|OMA.GuySmallPrimeCover.multiplier_le_three_of_three_not_dvd
+'OMA.GuySmallPrimeCover.multiplier_le_three_of_three_not_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuySmallPrimeCover|OMA.GuySmallPrimeCover.weight_odd_prime|_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.weight_odd_prime
+'_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.weight_odd_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.eventually_repeated_odd_prime_product_gt_of_large_multiplier|OMA.GuyH2.eventually_repeated_odd_prime_product_gt_of_large_multiplier
+'OMA.GuyH2.eventually_repeated_odd_prime_product_gt_of_large_multiplier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.repeatedOddPrimeProduct_sq_le_two_mul_card_add_one|OMA.GuyH2.repeatedOddPrimeProduct_sq_le_two_mul_card_add_one
+'OMA.GuyH2.repeatedOddPrimeProduct_sq_le_two_mul_card_add_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.card_bound_below_odd|_private.GuyGrowingRepeatedPrimes.0.OMA.GuyH2.card_bound_below_odd
+'_private.GuyGrowingRepeatedPrimes.0.OMA.GuyH2.card_bound_below_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.eventually_repeated_odd_prime_count_gt_of_large_multiplier|OMA.GuyH2.eventually_repeated_odd_prime_count_gt_of_large_multiplier
+'OMA.GuyH2.eventually_repeated_odd_prime_count_gt_of_large_multiplier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.erdos_1053_growing_repeated_odd_prime_count|OMA.GuyH2.erdos_1053_growing_repeated_odd_prime_count
+'OMA.GuyH2.erdos_1053_growing_repeated_odd_prime_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.tendsto_loglog_nat|_private.GuyGrowingRepeatedPrimes.0.OMA.GuyH2.tendsto_loglog_nat
+'_private.GuyGrowingRepeatedPrimes.0.OMA.GuyH2.tendsto_loglog_nat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.tendsto_multiplier_majorant|_private.GuyGrowingRepeatedPrimes.0.OMA.GuyH2.tendsto_multiplier_majorant
+'_private.GuyGrowingRepeatedPrimes.0.OMA.GuyH2.tendsto_multiplier_majorant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.littleO_of_eventually_multiplier_lt|_private.GuyGrowingRepeatedPrimes.0.OMA.GuyH2.littleO_of_eventually_multiplier_lt
+'_private.GuyGrowingRepeatedPrimes.0.OMA.GuyH2.littleO_of_eventually_multiplier_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.erdos_1053_growing_repeated_odd_prime_product|OMA.GuyH2.erdos_1053_growing_repeated_odd_prime_product
+'OMA.GuyH2.erdos_1053_growing_repeated_odd_prime_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.odd_product_sq_le_card|_private.GuyGrowingRepeatedPrimes.0.OMA.GuyH2.odd_product_sq_le_card
+'_private.GuyGrowingRepeatedPrimes.0.OMA.GuyH2.odd_product_sq_le_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.multiplier_ratio_le_of_repeated_odd_prime_product_le_log|OMA.GuyH2.multiplier_ratio_le_of_repeated_odd_prime_product_le_log
+'OMA.GuyH2.multiplier_ratio_le_of_repeated_odd_prime_product_le_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

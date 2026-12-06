@@ -1,0 +1,18 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+-DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true
+PASS Erdos1053.erdos_1053.variants.guy.R2
+PASS GuyRepeatedPrimeMultiplier
+PASS GuyOddPerfect
+PASS GuyH2
+PASS GuyTriperfect
+PASS GuySquarefreeMultiplier
+PASS GuySquarefreeResidues
+PASS GuyTriperfectChains
+PASS GuyTriperfectSmall
+PASS GuyTriperfectIndexGcd
+PASS GuyFourPerfect
+PASS GuyTriperfectPrimitive
+PASS GuySmallPrimeCover
+PASS GuyGrowingRepeatedPrimes
