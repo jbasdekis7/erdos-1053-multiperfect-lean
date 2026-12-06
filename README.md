@@ -37,10 +37,10 @@ In the flat classifications, the *index* is $t=a+1$. An index is *11-smooth* if 
 
 ## Reproduce the audit
 
-With Git, Python 3.9 or later, and Lean’s toolchain manager `elan` (with `lake` on your path), run these commands from a directory where the two checkouts can sit side by side. The pinned `formal-conjectures` manifest selects Mathlib at `0df444a360eaa60ab8c11dca51a86af692955474`. [Pinned upstream checkout](https://github.com/google-deepmind/formal-conjectures/tree/9097e2f90e66d2f6244209cb1c07f7120d17ec53)
+With Git, Python 3.9 or later, and Lean’s toolchain manager `elan` (with `lake` on your path), run these commands from a directory where the two checkouts can sit side by side. The archive clone preserves line endings so that the audited source hashes also match on Windows. The pinned `formal-conjectures` manifest selects Mathlib at `0df444a360eaa60ab8c11dca51a86af692955474`. [Pinned upstream checkout](https://github.com/google-deepmind/formal-conjectures/tree/9097e2f90e66d2f6244209cb1c07f7120d17ec53)
 
 ```sh
-git clone https://github.com/jbasdekis7/erdos-1053-multiperfect-lean.git
+git clone --config core.autocrlf=false https://github.com/jbasdekis7/erdos-1053-multiperfect-lean.git
 git clone https://github.com/google-deepmind/formal-conjectures.git
 cd formal-conjectures
 git checkout --detach 9097e2f90e66d2f6244209cb1c07f7120d17ec53
