@@ -2,10 +2,12 @@
 
 For a positive integer $n$, let $\sigma(n)=\sum_{d\mid n}d$ be the sum of its positive divisors. If $\sigma(n)=kn$ for an integer $k$, then $n$ is *multiperfect* and $k$ is its *multiplicity*. Erdős Problem #1053 asks whether $k=o(\log\log n)$ as $n\to\infty$ through multiperfect numbers. Guy asks whether, for every fixed $k\ge 3$, only finitely many such $n$ exist. Both questions remain open in full generality. [Erdős Problem #1053](https://www.erdosproblems.com/1053)
 
-Kevin A. Broughan and Qizhi Zhou call an even number *flat* if it has the form $n=2^a m$ with $a\ge 1$ and $m$ odd and squarefree. In §5 of “Divisibility by 3 of Even Multiperfect Numbers of Abundancy 3 and 4” (*Journal of Integer Sequences* **13** (2010), Article 10.1.5), they ask for an upper bound on flat multiplicities and conjecture that every even four-perfect number is divisible by 3. [Paper, §5, p. 9](https://cs.uwaterloo.ca/journals/JIS/VOL13/Broughan/broughan17d.pdf#page=9)
+Kevin A. Broughan and Qizhi Zhou call a positive integer *flat* if it has the form $n=2^a m$ with $a\ge 0$ and $m$ odd and squarefree (their Definition 1). In §5 of “Divisibility by 3 of Even Multiperfect Numbers of Abundancy 3 and 4” (*Journal of Integer Sequences* **13** (2010), Article 10.1.5), they ask for an upper bound on flat multiplicities and recall the conjecture that every even four-perfect number is divisible by 3. [Paper, §5, p. 9](https://cs.uwaterloo.ca/journals/JIS/VOL13/Broughan/broughan17d.pdf#page=9)
 
-- **Multiplicity at most 9.** Every flat multiperfect number satisfies $k\le 9$, answering the upper-bound question in §5. The Lean theorem also allows $a=0$. The uniform bound gives the Erdős limit for all multiperfect numbers with squarefree odd part. [`multiplier_le_nine_of_squarefree_odd_part`](reductions/GuySquarefreeMultiplier.lean#L229) · [`erdos_1053_squarefree_odd_part`](reductions/GuySquarefreeMultiplier.lean#L247)
-- **Divisibility by 3.** If $3\nmid m$, then $k\le 3$. Thus every flat multiperfect number with $k\ge 4$ has $3\mid m$, and hence $3\mid n$. At $k=4$ this proves the flat case of the divisibility conjecture in §5. [`multiplier_le_three_of_three_not_dvd`](reductions/GuySmallPrimeCover.lean#L200) · [`three_dvd_of_fourperfect`](reductions/GuySmallPrimeCover.lean#L275)
+- **Multiplicity at most 9.** Every flat multiperfect number satisfies $k\le 9$. This gives an explicit bound for the question in §5. Boundedness with an unspecified constant also follows from a general bound of Yi Yu ([doi:10.5281/zenodo.24730006](https://doi.org/10.5281/zenodo.24730006)), and the paper below improves the bound to $k\le 6$. As a consequence, $k/\log\log n\to 0$ through multiperfect numbers with squarefree odd part. This restricted limit follows from bounded $k$ alone. It is not progress on Erdős's question, which concerns numbers of large multiplicity. [`multiplier_le_nine_of_squarefree_odd_part`](reductions/GuySquarefreeMultiplier.lean#L229) · [`erdos_1053_squarefree_odd_part`](reductions/GuySquarefreeMultiplier.lean#L247)
+- **Divisibility by 3.** If $3\nmid m$, then $k\le 3$. Thus every flat multiperfect number with $k\ge 4$ has $3\mid m$, and hence $3\mid n$. At $k=4$ this proves the flat case of the divisibility conjecture recalled in §5. [`multiplier_le_three_of_three_not_dvd`](reductions/GuySmallPrimeCover.lean#L200) · [`three_dvd_of_fourperfect`](reductions/GuySmallPrimeCover.lean#L275)
+
+**Paper.** J. Basdekis, *A bound on the abundancy of flat multiperfect numbers* (preprint, 2026), [doi:10.6084/m9.figshare.35304808](https://doi.org/10.6084/m9.figshare.35304808). It proves the stronger bound $k\le 6$, shows that $k\ge 4$ also forces $a$ to be even, and discusses prior work. Its supplementary material contains this repository as of commit `0d9cf14`, together with the two further Lean files that prove the stronger statements.
 
 ## Proof idea
 
@@ -15,25 +17,29 @@ Apply the completely multiplicative weight defined by $F(2)=2$ and $F(p)=p-1$ fo
 
 In the flat classifications, the *index* is $t=a+1$. An index is *11-smooth* if all its prime divisors are at most 11.
 
+The 11-smooth classifications below are not new results. For flat 3- and 4-perfect numbers the index has at most two prime factors, counted with multiplicity, so an 11-smooth index is at most 121. The computation of Cohen and Sorli ([*Integers* **12A** (2012), Article A6](https://math.colgate.edu/~integers/a6self/a6self.pdf), Theorem 7, which covers $a\le 718$) therefore already gives the same numbers, applied to $n/3$ for four-perfect numbers. The modules re-check them independently of that computation.
+
+The Erdős 1053 limits below hold only for the families named. Erdős's question concerns all multiperfect numbers and remains open.
+
 | Module | What it proves |
 | --- | --- |
-| **Multiplicity bounds and Erdős 1053 limits** | |
-| [GuySquarefreeMultiplier](reductions/GuySquarefreeMultiplier.lean) | The bound $k\le 9$ and the Erdős limit for squarefree odd part. |
-| [GuyRepeatedPrimeMultiplier](reductions/GuyRepeatedPrimeMultiplier.lean) | The bound in terms of $W$, and the Erdős limit when $W$ or the number of repeated odd primes is bounded. |
-| [GuyGrowingRepeatedPrimes](reductions/GuyGrowingRepeatedPrimes.lean) | With $T=\log\log\log n$, the limit holds when $W\le cT$ for fixed $0\lt c\lt 1/8$, or when at most $T^2/1024$ odd primes have squares dividing $n$. |
+| **Multiplicity bounds and restricted Erdős 1053 limits** | |
+| [GuySquarefreeMultiplier](reductions/GuySquarefreeMultiplier.lean) | The bound $k\le 9$, and the Erdős 1053 limit restricted to squarefree odd part. |
+| [GuyRepeatedPrimeMultiplier](reductions/GuyRepeatedPrimeMultiplier.lean) | The bound in terms of $W$, and the limit restricted to numbers whose $W$, or whose number of repeated odd primes, is bounded. |
+| [GuyGrowingRepeatedPrimes](reductions/GuyGrowingRepeatedPrimes.lean) | With $T=\log\log\log n$, the restricted limit holds when $W\le cT$ for fixed $0\lt c\lt 1/8$, or when at most $T^2/1024$ odd primes have squares dividing $n$. |
 | **Flat 3- and 4-perfect structure and classifications** | |
 | [GuyTriperfect](reductions/GuyTriperfect.lean) | A height and prime-successor product determine the odd part. For $k=3$ they give an exact test on $t$, which must be prime or semiprime. |
-| [GuyTriperfectSmall](reductions/GuyTriperfectSmall.lean) | For 11-smooth $t$, the exponents $a$ that admit a flat triperfect number are exactly 3, 5, 8, 9, 13 and 14. |
+| [GuyTriperfectSmall](reductions/GuyTriperfectSmall.lean) | For 11-smooth $t$, re-verifies that the exponents $a$ that admit a flat triperfect number are exactly 3, 5, 8, 9, 13 and 14. |
 | [GuyTriperfectChains](reductions/GuyTriperfectChains.lean) | A height bound passes from each divisor of $p+1$ to the odd prime $p$. Combining these chains with multiplicative orders rules out triperfect indices divisible by 1129, among other families. |
 | [GuyTriperfectIndexGcd](reductions/GuyTriperfectIndexGcd.lean) | The unique flat triperfect number with $\gcd(t,2^t-1)\gt 1$ is $672$, at index 6. |
 | [GuyTriperfectPrimitive](reductions/GuyTriperfectPrimitive.lean) | At $t=pq$ with $2^p-1$ and $2^q-1$ prime, tests triperfectness using the factor left in $2^t-1$ after removing each distinct prime among $2^p-1$ and $2^q-1$ once. |
-| [GuyFourPerfect](reductions/GuyFourPerfect.lean) | Multiplication by 3 takes triperfect numbers coprime to 3 to four-perfect numbers. Classifies the flat four-perfect multiples of 3 with 11-smooth index. |
-| [GuySmallPrimeCover](reductions/GuySmallPrimeCover.lean) | Proves $3\mid m$ for $k\ge 4$ and that at least one of 3, 5 and 7 divides $m$ for $k=3$. Completes the 11-smooth flat four-perfect classification. |
+| [GuyFourPerfect](reductions/GuyFourPerfect.lean) | Multiplication by 3 takes triperfect numbers coprime to 3 to four-perfect numbers. Re-verifies the classification of the flat four-perfect multiples of 3 with 11-smooth index. |
+| [GuySmallPrimeCover](reductions/GuySmallPrimeCover.lean) | Proves $3\mid m$ for $k\ge 4$ and that at least one of 3, 5 and 7 divides $m$ for $k=3$. Completes that re-verification for all flat four-perfect numbers with 11-smooth index. |
 | [GuySquarefreeResidues](reductions/GuySquarefreeResidues.lean) | At most $1+v_3(k)$ prime divisors of $m$ are congruent to 2 modulo 3, where $v_3(k)$ is the exponent of 3 in $k$. |
 | **Guy variant reductions and obstructions** | |
 | [R2](reductions/Erdos1053.erdos_1053.variants.guy.R2.lean) | For each fixed $k\ge 3$, bounds on repeated primes and on exponents at bounded primes imply finiteness. In that range, only $n=120$ occurs if every full prime power of exponent at least 2 in $n$ is at most 8. |
 | [GuyH2](reductions/GuyH2.lean) | Given the repeated-prime bound, reduces the exponent bound to the prime 2. Also proves finiteness for odd numbers of fixed rational abundancy $\sigma(n)/n$ with a bounded number of distinct prime factors. |
-| [GuyOddPerfect](reductions/GuyOddPerfect.lean) | Doubling identifies odd perfect numbers with triperfect numbers congruent to 2 modulo 4. Finiteness of all triperfect numbers would therefore imply finiteness of odd perfect numbers. |
+| [GuyOddPerfect](reductions/GuyOddPerfect.lean) | Doubling identifies odd perfect numbers with triperfect numbers congruent to 2 modulo 4. Finiteness of all triperfect numbers would therefore imply finiteness of odd perfect numbers. The correspondence is classical (Cohen and Sorli, Lemma 1). |
 
 ## Reproduce the audit
 
@@ -52,4 +58,4 @@ python audit/verify.py ../formal-conjectures --check-board
 
 The script builds all 14 modules with warnings as errors and runs `#print axioms` on 262 source declarations, including 104 public theorems and lemmas. The optional `--check-board` also checks a Guy reduction against two published source files fetched by hash. [Build record](audit/build.txt) · [Source hashes and imports](audit/modules.tsv) · [Declaration catalogue](audit/declarations.tsv) · [Raw axiom output](audit/axioms.txt)
 
-These proofs were developed using AI coding agents and mechanically verified by the Lean 4.33.1 kernel. The only axioms reported were `propext`, `Classical.choice` and `Quot.sound`. Exhaustive historical-priority checking was outside the scope of this work. [Apache-2.0 license](LICENSE)
+These proofs were developed using AI coding agents and mechanically verified by the Lean 4.33.1 kernel. The only axioms reported were `propext`, `Classical.choice` and `Quot.sound`. Prior work is discussed in the paper above. [Apache-2.0 license](LICENSE)
