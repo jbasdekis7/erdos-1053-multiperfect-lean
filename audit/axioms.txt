@@ -220,6 +220,46 @@ DECL|GuyH2|OMA.GuyH2.gapExponent|OMA.GuyH2.gapExponent
 'OMA.GuyH2.gapExponent' does not depend on any axioms
 DECL|GuyH2|OMA.GuyH2.finite_of_bounded_repeated_primes_and_two|OMA.GuyH2.finite_of_bounded_repeated_primes_and_two
 'OMA.GuyH2.finite_of_bounded_repeated_primes_and_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.eventually_repeated_odd_prime_product_gt_of_large_multiplier|OMA.GuyH2.eventually_repeated_odd_prime_product_gt_of_large_multiplier
+'OMA.GuyH2.eventually_repeated_odd_prime_product_gt_of_large_multiplier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.repeatedOddPrimeProduct_sq_le_two_mul_card_add_one|OMA.GuyH2.repeatedOddPrimeProduct_sq_le_two_mul_card_add_one
+'OMA.GuyH2.repeatedOddPrimeProduct_sq_le_two_mul_card_add_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.card_bound_below_odd|_private.GuyGrowingRepeatedPrimes.0.OMA.GuyH2.card_bound_below_odd
+'_private.GuyGrowingRepeatedPrimes.0.OMA.GuyH2.card_bound_below_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.eventually_repeated_odd_prime_count_gt_of_large_multiplier|OMA.GuyH2.eventually_repeated_odd_prime_count_gt_of_large_multiplier
+'OMA.GuyH2.eventually_repeated_odd_prime_count_gt_of_large_multiplier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.erdos_1053_growing_repeated_odd_prime_count|OMA.GuyH2.erdos_1053_growing_repeated_odd_prime_count
+'OMA.GuyH2.erdos_1053_growing_repeated_odd_prime_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.tendsto_loglog_nat|_private.GuyGrowingRepeatedPrimes.0.OMA.GuyH2.tendsto_loglog_nat
+'_private.GuyGrowingRepeatedPrimes.0.OMA.GuyH2.tendsto_loglog_nat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.tendsto_multiplier_majorant|_private.GuyGrowingRepeatedPrimes.0.OMA.GuyH2.tendsto_multiplier_majorant
+'_private.GuyGrowingRepeatedPrimes.0.OMA.GuyH2.tendsto_multiplier_majorant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.littleO_of_eventually_multiplier_lt|_private.GuyGrowingRepeatedPrimes.0.OMA.GuyH2.littleO_of_eventually_multiplier_lt
+'_private.GuyGrowingRepeatedPrimes.0.OMA.GuyH2.littleO_of_eventually_multiplier_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.erdos_1053_growing_repeated_odd_prime_product|OMA.GuyH2.erdos_1053_growing_repeated_odd_prime_product
+'OMA.GuyH2.erdos_1053_growing_repeated_odd_prime_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.odd_product_sq_le_card|_private.GuyGrowingRepeatedPrimes.0.OMA.GuyH2.odd_product_sq_le_card
+'_private.GuyGrowingRepeatedPrimes.0.OMA.GuyH2.odd_product_sq_le_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.multiplier_ratio_le_of_repeated_odd_prime_product_le_log|OMA.GuyH2.multiplier_ratio_le_of_repeated_odd_prime_product_le_log
+'OMA.GuyH2.multiplier_ratio_le_of_repeated_odd_prime_product_le_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
 DECL|GuyTriperfect|OMA.GuyH2.tree_three|_private.GuyTriperfect.0.OMA.GuyH2.tree_three
 '_private.GuyTriperfect.0.OMA.GuyH2.tree_three' depends on axioms: [propext, Classical.choice, Quot.sound]
 DECL|GuyTriperfect|OMA.GuyH2.tree_product_of_squarefree_odd_part|OMA.GuyH2.tree_product_of_squarefree_odd_part
@@ -646,43 +686,257 @@ DECL|GuySmallPrimeCover|OMA.GuySmallPrimeCover.weight_odd_prime|_private.GuySmal
 '_private.GuySmallPrimeCover.0.OMA.GuySmallPrimeCover.weight_odd_prime' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
-DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.eventually_repeated_odd_prime_product_gt_of_large_multiplier|OMA.GuyH2.eventually_repeated_odd_prime_product_gt_of_large_multiplier
-'OMA.GuyH2.eventually_repeated_odd_prime_product_gt_of_large_multiplier' depends on axioms: [propext,
+DECL|PaperCorollaries|OMA.PaperCorollaries.multiplier_le_seven_or_eq_nine_of_squarefree_odd_part|OMA.PaperCorollaries.multiplier_le_seven_or_eq_nine_of_squarefree_odd_part
+'OMA.PaperCorollaries.multiplier_le_seven_or_eq_nine_of_squarefree_odd_part' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
-DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.repeatedOddPrimeProduct_sq_le_two_mul_card_add_one|OMA.GuyH2.repeatedOddPrimeProduct_sq_le_two_mul_card_add_one
-'OMA.GuyH2.repeatedOddPrimeProduct_sq_le_two_mul_card_add_one' depends on axioms: [propext,
+DECL|PaperCorollaries|OMA.PaperCorollaries.fourperfect_even_exponent|OMA.PaperCorollaries.fourperfect_even_exponent
+'OMA.PaperCorollaries.fourperfect_even_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|PaperCorollaries|OMA.PaperCorollaries.cardFactors_exponent_succ_le_four|OMA.PaperCorollaries.cardFactors_exponent_succ_le_four
+'OMA.PaperCorollaries.cardFactors_exponent_succ_le_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|PaperCorollaries|OMA.PaperCorollaries.multiplier_ne_eight_of_squarefree_odd_part|OMA.PaperCorollaries.multiplier_ne_eight_of_squarefree_odd_part
+'OMA.PaperCorollaries.multiplier_ne_eight_of_squarefree_odd_part' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
-DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.card_bound_below_odd|_private.GuyGrowingRepeatedPrimes.0.OMA.GuyH2.card_bound_below_odd
-'_private.GuyGrowingRepeatedPrimes.0.OMA.GuyH2.card_bound_below_odd' depends on axioms: [propext,
+DECL|PaperStrongerBound|OMA.PaperStrongerBound.leaf_product_le|_private.PaperStrongerBound.0.OMA.PaperStrongerBound.leaf_product_le
+'_private.PaperStrongerBound.0.OMA.PaperStrongerBound.leaf_product_le' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
-DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.eventually_repeated_odd_prime_count_gt_of_large_multiplier|OMA.GuyH2.eventually_repeated_odd_prime_count_gt_of_large_multiplier
-'OMA.GuyH2.eventually_repeated_odd_prime_count_gt_of_large_multiplier' depends on axioms: [propext,
+DECL|PaperStrongerBound|OMA.PaperStrongerBound.growing_ratio_index|_private.PaperStrongerBound.0.OMA.PaperStrongerBound.growing_ratio_index
+'_private.PaperStrongerBound.0.OMA.PaperStrongerBound.growing_ratio_index' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
-DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.erdos_1053_growing_repeated_odd_prime_count|OMA.GuyH2.erdos_1053_growing_repeated_odd_prime_count
-'OMA.GuyH2.erdos_1053_growing_repeated_odd_prime_count' depends on axioms: [propext, Classical.choice, Quot.sound]
-DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.tendsto_loglog_nat|_private.GuyGrowingRepeatedPrimes.0.OMA.GuyH2.tendsto_loglog_nat
-'_private.GuyGrowingRepeatedPrimes.0.OMA.GuyH2.tendsto_loglog_nat' depends on axioms: [propext,
+DECL|PaperStrongerBound|OMA.PaperStrongerBound.multiplier_ne_nine_of_squarefree_odd_part|OMA.PaperStrongerBound.multiplier_ne_nine_of_squarefree_odd_part
+'OMA.PaperStrongerBound.multiplier_ne_nine_of_squarefree_odd_part' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
-DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.tendsto_multiplier_majorant|_private.GuyGrowingRepeatedPrimes.0.OMA.GuyH2.tendsto_multiplier_majorant
-'_private.GuyGrowingRepeatedPrimes.0.OMA.GuyH2.tendsto_multiplier_majorant' depends on axioms: [propext,
+DECL|PaperStrongerBound|OMA.PaperStrongerBound.ratio_nonneg|_private.PaperStrongerBound.0.OMA.PaperStrongerBound.ratio_nonneg
+'_private.PaperStrongerBound.0.OMA.PaperStrongerBound.ratio_nonneg' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
-DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.littleO_of_eventually_multiplier_lt|_private.GuyGrowingRepeatedPrimes.0.OMA.GuyH2.littleO_of_eventually_multiplier_lt
-'_private.GuyGrowingRepeatedPrimes.0.OMA.GuyH2.littleO_of_eventually_multiplier_lt' depends on axioms: [propext,
+DECL|PaperStrongerBound|OMA.PaperStrongerBound.three_mul_weight_le|_private.PaperStrongerBound.0.OMA.PaperStrongerBound.three_mul_weight_le
+'_private.PaperStrongerBound.0.OMA.PaperStrongerBound.three_mul_weight_le' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
-DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.erdos_1053_growing_repeated_odd_prime_product|OMA.GuyH2.erdos_1053_growing_repeated_odd_prime_product
-'OMA.GuyH2.erdos_1053_growing_repeated_odd_prime_product' depends on axioms: [propext, Classical.choice, Quot.sound]
-DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.odd_product_sq_le_card|_private.GuyGrowingRepeatedPrimes.0.OMA.GuyH2.odd_product_sq_le_card
-'_private.GuyGrowingRepeatedPrimes.0.OMA.GuyH2.odd_product_sq_le_card' depends on axioms: [propext,
+DECL|PaperStrongerBound|OMA.PaperStrongerBound.multiplier_le_three_of_odd_exponent|OMA.PaperStrongerBound.multiplier_le_three_of_odd_exponent
+'OMA.PaperStrongerBound.multiplier_le_three_of_odd_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|PaperStrongerBound|OMA.PaperStrongerBound.ratio_at_leaf|_private.PaperStrongerBound.0.OMA.PaperStrongerBound.ratio_at_leaf
+'_private.PaperStrongerBound.0.OMA.PaperStrongerBound.ratio_at_leaf' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
-DECL|GuyGrowingRepeatedPrimes|OMA.GuyH2.multiplier_ratio_le_of_repeated_odd_prime_product_le_log|OMA.GuyH2.multiplier_ratio_le_of_repeated_odd_prime_product_le_log
-'OMA.GuyH2.multiplier_ratio_le_of_repeated_odd_prime_product_le_log' depends on axioms: [propext,
+DECL|PaperStrongerBound|OMA.PaperStrongerBound.weight_lt|_private.PaperStrongerBound.0.OMA.PaperStrongerBound.weight_lt
+'_private.PaperStrongerBound.0.OMA.PaperStrongerBound.weight_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|PaperStrongerBound|OMA.PaperStrongerBound.ratio_le_one|_private.PaperStrongerBound.0.OMA.PaperStrongerBound.ratio_le_one
+'_private.PaperStrongerBound.0.OMA.PaperStrongerBound.ratio_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|PaperStrongerBound|OMA.PaperStrongerBound.weighted_product|_private.PaperStrongerBound.0.OMA.PaperStrongerBound.weighted_product
+'_private.PaperStrongerBound.0.OMA.PaperStrongerBound.weighted_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|PaperStrongerBound|OMA.PaperStrongerBound.nine_mul_weight_le|_private.PaperStrongerBound.0.OMA.PaperStrongerBound.nine_mul_weight_le
+'_private.PaperStrongerBound.0.OMA.PaperStrongerBound.nine_mul_weight_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|PaperStrongerBound|OMA.PaperStrongerBound.odd_prime_of_mem|_private.PaperStrongerBound.0.OMA.PaperStrongerBound.odd_prime_of_mem
+'_private.PaperStrongerBound.0.OMA.PaperStrongerBound.odd_prime_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|PaperStrongerBound|OMA.PaperStrongerBound.multiplier_ne_seven_of_squarefree_odd_part|OMA.PaperStrongerBound.multiplier_ne_seven_of_squarefree_odd_part
+'OMA.PaperStrongerBound.multiplier_ne_seven_of_squarefree_odd_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|PaperStrongerBound|OMA.PaperStrongerBound.loss|_private.PaperStrongerBound.0.OMA.PaperStrongerBound.loss
+'_private.PaperStrongerBound.0.OMA.PaperStrongerBound.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|PaperStrongerBound|OMA.PaperStrongerBound.ratio_le_half|_private.PaperStrongerBound.0.OMA.PaperStrongerBound.ratio_le_half
+'_private.PaperStrongerBound.0.OMA.PaperStrongerBound.ratio_le_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|PaperStrongerBound|OMA.PaperStrongerBound.ratio_le_four_fifths|_private.PaperStrongerBound.0.OMA.PaperStrongerBound.ratio_le_four_fifths
+'_private.PaperStrongerBound.0.OMA.PaperStrongerBound.ratio_le_four_fifths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|PaperStrongerBound|OMA.PaperStrongerBound.three_dvd_and_even_exponent_of_four_le|OMA.PaperStrongerBound.three_dvd_and_even_exponent_of_four_le
+'OMA.PaperStrongerBound.three_dvd_and_even_exponent_of_four_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|PaperStrongerBound|OMA.PaperStrongerBound.multiplier_le_six_of_squarefree_odd_part|OMA.PaperStrongerBound.multiplier_le_six_of_squarefree_odd_part
+'OMA.PaperStrongerBound.multiplier_le_six_of_squarefree_odd_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|PaperStrongerBound|OMA.PaperStrongerBound.weight_odd_prime|_private.PaperStrongerBound.0.OMA.PaperStrongerBound.weight_odd_prime
+'_private.PaperStrongerBound.0.OMA.PaperStrongerBound.weight_odd_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|PaperStrongerBound|OMA.PaperStrongerBound.retained_product|_private.PaperStrongerBound.0.OMA.PaperStrongerBound.retained_product
+'_private.PaperStrongerBound.0.OMA.PaperStrongerBound.retained_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|PaperStrongerBound|OMA.PaperStrongerBound.prod_ratio_le_three|_private.PaperStrongerBound.0.OMA.PaperStrongerBound.prod_ratio_le_three
+'_private.PaperStrongerBound.0.OMA.PaperStrongerBound.prod_ratio_le_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|PaperStrongerBound|OMA.PaperStrongerBound.multiplierWeight_lt_six_of_squarefree_odd_part|OMA.PaperStrongerBound.multiplierWeight_lt_six_of_squarefree_odd_part
+'OMA.PaperStrongerBound.multiplierWeight_lt_six_of_squarefree_odd_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|PaperStrongerBound|OMA.PaperStrongerBound.ratio|_private.PaperStrongerBound.0.OMA.PaperStrongerBound.ratio
+'_private.PaperStrongerBound.0.OMA.PaperStrongerBound.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|PaperStrongerBound|OMA.PaperStrongerBound.prod_ratio_le|_private.PaperStrongerBound.0.OMA.PaperStrongerBound.prod_ratio_le
+'_private.PaperStrongerBound.0.OMA.PaperStrongerBound.prod_ratio_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|PaperStrongerBound|OMA.PaperStrongerBound.leafIndex|_private.PaperStrongerBound.0.OMA.PaperStrongerBound.leafIndex
+'_private.PaperStrongerBound.0.OMA.PaperStrongerBound.leafIndex' does not depend on any axioms
+DECL|PaperStrongerBound|OMA.PaperStrongerBound.multiplier_le_six_or_eq_nine_of_squarefree_odd_part|OMA.PaperStrongerBound.multiplier_le_six_or_eq_nine_of_squarefree_odd_part
+'OMA.PaperStrongerBound.multiplier_le_six_or_eq_nine_of_squarefree_odd_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.ratio_nonneg|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.ratio_nonneg
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.ratio_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.parent_of_thirteen|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.parent_of_thirteen
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.parent_of_thirteen' depends on axioms: [propext, Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.multiplier_ne_five_of_squarefree_odd_part|OMA.FlatAbundancyFour.multiplier_ne_five_of_squarefree_odd_part
+'OMA.FlatAbundancyFour.multiplier_ne_five_of_squarefree_odd_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.parent_of_five|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.parent_of_five
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.parent_of_five' depends on axioms: [propext, Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.multiplier_le_four_of_squarefree_odd_part|OMA.FlatAbundancyFour.multiplier_le_four_of_squarefree_odd_part
+'OMA.FlatAbundancyFour.multiplier_le_four_of_squarefree_odd_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.prod_ratio_le_no_seven|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.prod_ratio_le_no_seven
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.prod_ratio_le_no_seven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.split_three|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.split_three
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.split_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.weight_lt|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.weight_lt
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.weight_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.ratio_at_leaf|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.ratio_at_leaf
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.ratio_at_leaf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.weight_mul_le|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.weight_mul_le
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.weight_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.exists_dvd_of_sum_pos|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.exists_dvd_of_sum_pos
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.exists_dvd_of_sum_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.not_dvd_mersenne|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.not_dvd_mersenne
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.not_dvd_mersenne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.leaf_product_le_two|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.leaf_product_le_two
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.leaf_product_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.three_five_chain|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.three_five_chain
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.three_five_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.growing_ratio_index|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.growing_ratio_index
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.growing_ratio_index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.factorization_eq_one_of_mem|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.factorization_eq_one_of_mem
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.factorization_eq_one_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.parent_of_eleven|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.parent_of_eleven
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.parent_of_eleven' depends on axioms: [propext, Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.eleven_chain|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.eleven_chain
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.eleven_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.split_two|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.split_two
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.split_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.five_chain|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.five_chain
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.five_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.prod_ratio_le_base|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.prod_ratio_le_base
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.prod_ratio_le_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.parent_of_seven|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.parent_of_seven
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.parent_of_seven' depends on axioms: [propext, Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.weighted_product|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.weighted_product
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.weighted_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.ratio_le_one|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.ratio_le_one
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.ratio_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.odd_prime_of_mem|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.odd_prime_of_mem
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.odd_prime_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.prod_ratio_le_no_three|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.prod_ratio_le_no_three
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.prod_ratio_le_no_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.loss|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.loss
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.retained_product|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.retained_product
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.retained_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.ratio_le_of_dvd|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.ratio_le_of_dvd
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.ratio_le_of_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.ratio_three|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.ratio_three
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.ratio_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.prod_ratio_le_all|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.prod_ratio_le_all
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.prod_ratio_le_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.exists_second|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.exists_second
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.exists_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.cardFactors_exponent_succ_le_two|OMA.FlatAbundancyFour.cardFactors_exponent_succ_le_two
+'OMA.FlatAbundancyFour.cardFactors_exponent_succ_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.weight_odd_prime|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.weight_odd_prime
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.weight_odd_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.parent_of_five_not_three|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.parent_of_five_not_three
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.parent_of_five_not_three' depends on axioms: [propext, Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.absurd_bound|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.absurd_bound
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.absurd_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.multiplier_ne_six_of_squarefree_odd_part|OMA.FlatAbundancyFour.multiplier_ne_six_of_squarefree_odd_part
+'OMA.FlatAbundancyFour.multiplier_ne_six_of_squarefree_odd_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.ratio|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.ratio
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.leafIndex|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.leafIndex
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.leafIndex' does not depend on any axioms
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.split_one|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.split_one
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.split_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DECL|FlatAbundancyFour|OMA.FlatAbundancyFour.ratio_seven|_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.ratio_seven
+'_private.FlatAbundancyFour.0.OMA.FlatAbundancyFour.ratio_seven' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]

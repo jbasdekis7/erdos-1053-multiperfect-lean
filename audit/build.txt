@@ -6,6 +6,7 @@ PASS Erdos1053.erdos_1053.variants.guy.R2
 PASS GuyRepeatedPrimeMultiplier
 PASS GuyOddPerfect
 PASS GuyH2
+PASS GuyGrowingRepeatedPrimes
 PASS GuyTriperfect
 PASS GuySquarefreeMultiplier
 PASS GuySquarefreeResidues
@@ -15,4 +16,6 @@ PASS GuyTriperfectIndexGcd
 PASS GuyFourPerfect
 PASS GuyTriperfectPrimitive
 PASS GuySmallPrimeCover
-PASS GuyGrowingRepeatedPrimes
+PASS PaperCorollaries
+PASS PaperStrongerBound
+PASS FlatAbundancyFour
